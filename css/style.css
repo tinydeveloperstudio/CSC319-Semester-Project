@@ -3,7 +3,7 @@
 }
 
 body {
-    background-color: rgb(106, 139, 179);
+    background-color: rgb(120, 140, 168);
 }
 
 .topGrid, .localGrid {
@@ -19,18 +19,22 @@ body {
     padding-bottom: 20px;
     padding-top: 0px;
     border-radius: 15px;
-    background-color: rgb(139, 167, 202);
+    background-color: rgb(167, 184, 205);
 }
 
 header {
     display: grid;
     padding: 18px;
     margin: -8px;
-    grid-template-columns: repeat(2, 1fr);
-    background-color: rgb(139, 167, 202);
+    grid-template-columns: repeat(5, 1fr);
+    background-color: rgb(145, 166, 193);
 }
 
 header h1 {
+    grid-column: span 4;
+}
+
+header h2 {
     grid-column: span 2;
 }
 
@@ -49,6 +53,16 @@ button {
     padding: 3px;
     background-color: rgb(181, 195, 216);
     font-weight: bolder;
+}
+
+button:hover, li a:hover {
+    border: 1px solid rgb(92, 125, 175);
+    background-color: rgb(92, 125, 175);
+    cursor: pointer;
+}
+
+#studiesType, #localOrTop {
+    grid-column: span 3;
 }
 
 #localOrTop ul, #studiesType ul {
@@ -84,6 +98,14 @@ img {
     margin-bottom: 0px;
 }
 
+#rankingList {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    column-gap: 40px;
+    row-gap: 10px;
+}
+
 @media (max-width: 1000px) {
     .topGrid, .localGrid {
         display: grid;
@@ -105,5 +127,13 @@ img {
 
     #top10, #local, .button-row {
         grid-column: span 1;
+    }
+
+    #rankingList {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        column-gap: 40px;
+        row-gap: 10px;
     }
 }
