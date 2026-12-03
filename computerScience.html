@@ -34,21 +34,22 @@
         </nav>
     </header>
     <main>
+        <h2 id="top10">Top 10</h2>
+        <p id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row" id="schools">
+            <button onclick="toggleCard('carnegieMellon')">Carnegie Mellon</button>
+            <button onclick="toggleCard('MIT')">MIT</button>
+            <button onclick="toggleCard('stanford')">Stanford</button>
+            <button onclick="toggleCard('ucBerkeley')">UC-Berkeley</button>                
+            <button onclick="toggleCard('uiUrbana')">UIUC</button>                
+            <button onclick="toggleCard('princeton')">Princeton</button>
+            <button onclick="toggleCard('georgiaTech')">Georgia Tech</button>                
+            <button onclick="toggleCard('uwSeattle')">UW-Seattle</button>                
+            <button onclick="toggleCard('uTexas')">UT-Austin</button>
+            <button onclick="toggleCard('umAnnArbor')">UM-Ann Arbor</button>
+        </div>
+        <hr>
         <div class="topGrid">
-            <h2 id="top10">Top 10</h2>
-            <p id="helpText">Click on each school button to toggle their information card!</p>
-            <div class="button-row" id="schools">
-                <button onclick="toggleCard('carnegieMellon')">Carnegie Mellon</button>
-                <button onclick="toggleCard('MIT')">MIT</button>
-                <button onclick="toggleCard('stanford')">Stanford</button>
-                <button onclick="toggleCard('ucBerkeley')">UC-Berkeley</button>                
-                <button onclick="toggleCard('uiUrbana')">UIUC</button>                
-                <button onclick="toggleCard('princeton')">Princeton</button>
-                <button onclick="toggleCard('georgiaTech')">Georgia Tech</button>                
-                <button onclick="toggleCard('uwSeattle')">UW-Seattle</button>                
-                <button onclick="toggleCard('uTexas')">UT-Austin</button>
-                <button onclick="toggleCard('umAnnArbor')">UM-Ann Arbor</button>
-            </div>
             <div class="card" id="carnegieMellon" style="display:none">
                 <h3>Carnegie Mellon University</h3>
                 <h4>#1 in the U.S. for Computer Science.</h4>
@@ -57,7 +58,7 @@
                 <p>Carnegie Mellon University Wallpapers - Top Free Carnegie Mellon University Backgrounds - Wallpaperaccess, wallpaperaccess.com/carnegie-mellon-university</p>
                 <a href="https://www.cmu.edu/graduate/prospective/index.html">Carnegie Mellon Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
              <div class="card" id="MIT" style="display:none">
                 <h3>Massachusetts Institute of Technology</h3>
@@ -67,7 +68,7 @@
                 <p>“Massachusetts Institute of Technology.” Wikipedia, Wikimedia Foundation, 18 Oct. 2026, en.wikipedia.org /wiki/Wikipedia:GLAM/Massachusetts _Institute_of_Technology.</p>
                 <a href="https://oge.mit.edu/graduate-admissions/">MIT Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="stanford" style="display:none">
                 <h3>Stanford University</h3>
@@ -77,7 +78,7 @@
                 <p>“Stanford University Wallpapers - Wallpaper Cave.” WallpaperCave, wallpapercave.com/stanford-university-wallpapers.</p>
                 <a href="https://gradadmissions.stanford.edu">Stanford Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="ucBerkeley" style="display:none">
                 <h3>University of California - Berkeley</h3>
@@ -87,7 +88,7 @@
                 <p>Kelly, John. “John Kelly, Attorney.” 2022, 1 Jan. 1970, blog.law-kelly.com/2022/.</p>
                 <a href="https://gradapp.berkeley.edu/apply/">UC Berkeley Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uiUrbana" style="display:none">
                 <h3>University of Illinois - Urbana Champaign</h3>
@@ -97,7 +98,7 @@
                 <p>Castillo, Juan José Mendoza. “History of Programs at University of Illinois - Urbana Champaign.” Blog, 28 Mar. 2025, sabordavida.pt/ qual-e-a-historia-e-os-principais-programas-da-u-of-illinois-at-urbana-champaign/.</p>
                 <a href="https://grad.illinois.edu/admissions/apply-now">University of Illinois - Urbana Champaign Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="princeton" style="display:none">
                 <h3>Princeton University</h3>
@@ -107,7 +108,7 @@
                 <p>Princeton University Wallpapers - Top Free Princeton University Backgrounds - Wallpaperaccess, wallpaperaccess.com/princeton-university.</p>
                 <a href="https://www.princeton.edu/admission-aid/graduate-admission">Princeton Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="georgiaTech" style="display:none">
                 <h3>Georgia Institute of Technology</h3>
@@ -117,7 +118,7 @@
                 <p>Georgia Institute of Technology in Atlanta Image - Free Stock Photo - Public Domain Photo - CC0 Images, www.goodfreephotos.com/united-states/georgia/atlanta/georgia-institute-of-technology-in-atlanta.jpg.php</p>
                 <a href="https://grad.gatech.edu/admissions">Georgia Tech Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uwSeattle" style="display:none">
                 <h3>University of Washington - Seattle</h3>
@@ -127,7 +128,7 @@
                 <p>Turtle, Sea. “Quad Crowd.” Flickr, Yahoo!, 30 Nov. 2026, www.flickr.com/photos/sea-turtle/8618592346.</p>
                 <a href="https://grad.uw.edu/prospective-students/how-to-apply/apply-now/">UW-Seattle Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uTexas" style="display:none">
                 <h3>University of Texas - Austin</h3>
@@ -137,7 +138,7 @@
                 <p>University of Texas UT Austin Campus Aerial View from Helicopter High-Res Stock Photo - Getty Images, www.gettyimages.com/detail/photo/ university-of-texas-ut-austin-campus-aerial-view-royalty-free-image/165698942</p>
                 <a href="https://graduate.utexas.edu/admissions">University of Texas - Austin Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="umAnnArbor" style="display:none">
                 <h3>University of Michigan - Ann Arbor</h3>
@@ -147,25 +148,25 @@
                 <p>www.collegetuitioncompare.com/edu/ 170976/university-of-michigan-ann-arbor/.</p>
                 <a href="https://rackham.umich.edu/admissions/applying/">UM-Ann Arbor Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
-
+        <h2 id="local">Local 10</h2>
+        <p id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row" id="schools">
+            <button onclick="toggleCard('uiUrbanaL')">UIUC</button>
+            <button onclick="toggleCard('umAnnArborL')">UM-Ann Arbor</button>
+            <button onclick="toggleCard('uwMadisonL')">UW-Madison</button>
+            <button onclick="toggleCard('uChicagoL')">UChicago</button>
+            <button onclick="toggleCard('northwesternL')">Northwestern</button>
+            <button onclick="toggleCard('umTwinCitiesL')">UM-Twin Cities</button>
+            <button onclick="toggleCard('michiganStateL')">Michigan State</button>
+            <button onclick="toggleCard('uiChicagoL')">UIC</button>
+            <button onclick="toggleCard('uwMilwaukeeL')">UW-Milwaukee</button>
+            <button onclick="toggleCard('marquetteL')">Marquette</button>
+        </div>
+        <hr>
         <div class="localGrid">
-            <h2 id="local">Local 10</h2>
-            <p id="helpText">Click on each school button to toggle their information card!</p>
-            <div class="button-row" id="schools">
-                <button onclick="toggleCard('uiUrbanaL')">UIUC</button>
-                <button onclick="toggleCard('umAnnArborL')">UM-Ann Arbor</button>
-                <button onclick="toggleCard('uwMadisonL')">UW-Madison</button>
-                <button onclick="toggleCard('uChicagoL')">UChicago</button>
-                <button onclick="toggleCard('northwesternL')">Northwestern</button>
-                <button onclick="toggleCard('umTwinCitiesL')">UM-Twin Cities</button>
-                <button onclick="toggleCard('michiganStateL')">Michigan State</button>
-                <button onclick="toggleCard('uiChicagoL')">UIC</button>
-                <button onclick="toggleCard('uwMilwaukeeL')">UW-Milwaukee</button>
-                <button onclick="toggleCard('marquetteL')">Marquette</button>
-            </div>
             <div class="card" id="uiUrbanaL" style="display:none">
                 <h3>University of Illinois - Urbana Champaign</h3>
                 <h4>#5 in the U.S. for Computer Science</h4>
@@ -174,7 +175,7 @@
                 <p>Castillo, Juan José Mendoza. “History of Programs at University of Illinois - Urbana Champaign.” Blog, 28 Mar. 2025, sabordavida.pt/ qual-e-a-historia-e-os-principais-programas-da-u-of-illinois-at-urbana-champaign/.</p>
                 <a href="https://grad.illinois.edu/admissions/apply-now">University of Illinois - Urbana Champaign Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="umAnnArborL" style="display:none">
                 <h3>University of Michigan - Ann Arbor</h3>
@@ -184,7 +185,7 @@
                 <p>www.collegetuitioncompare.com/edu/ 170976/university-of-michigan-ann-arbor/.</p>
                 <a href="https://rackham.umich.edu/admissions/applying/">UM-Ann Arbor Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uwMadisonL" style="display:none">
                 <h3>University of Wisconsin - Madison</h3>
@@ -194,7 +195,7 @@
                 <p>“University of Wisconsin–Madison Named an Innovation and Economic Prosperity University.” News, 15 Oct. 2025, news.wisc.edu/ university-of-wisconsin-madison-named-an-innovation-and-economic-prosperity-university/.</p>
                 <a href="https://gradapply.wisc.edu/apply/">UW-Madison Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uChicagoL" style="display:none">
                 <h3>University of Chicago</h3>
@@ -204,7 +205,7 @@
                 <p>Smentkowski, Elena. “Illinois Licenses Are Set for Some Big Changes in 2025-Here’s What to Know.” Secret Chicago, 26 Feb. 2025, secretchicago.com/illinois-id-laws-2025/.</p>
                 <a href="https://grad.uchicago.edu">University of Chicago Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="northwesternL" style="display:none">
                 <h3>Northwestern University</h3>
@@ -214,7 +215,7 @@
                 <p>University Reviews Policies after Off-Campus Shooting - Northwestern Now, news.northwestern.edu/stories/2023/ 04/university-reviews-policies-after-off-campus-shooting.</p>
                 <a href="https://www.northwestern.edu/admissions/graduate-admissions.html">Northwestern Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="umTwinCitiesL" style="display:none">
                 <h3>University of Minnesota - Twin Cities</h3>
@@ -224,7 +225,7 @@
                 <p>“Visit the University of Minnesota Twin Cities.” Visit Us | University of Minnesota Twin Cities, admissions.tc.umn.edu/visit/visit-university-minnesota-twin-cities.</p>
                 <a href="https://grad.umn.edu/admissions">UM-Twin Cities Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="michiganStateL" style="display:none">
                 <h3>Michigan State University</h3>
@@ -234,7 +235,7 @@
                 <p>“Michigan State University: Lansing, MI.” Choose Lansing, www.lansing.org/michigan-state-university/.</p>
                 <a href="https://admissions.msu.edu/apply/graduate-students">Michigan State Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uiChicagoL" style="display:none">
                 <h3>University of Illinois - Chicago</h3>
@@ -244,7 +245,7 @@
                 <p>“University of Illinois at Chicago (UIC) Department of Communication.” Communication Studies, 12 Sept. 2012, www.communicationstudies.com/ communication-colleges/ university-of-illinois-at-chicago-uic-department-of-communication.</p>
                 <a href="https://admissions.uic.edu/graduate-professional">UIC Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uwMilwaukeeL" style="display:none">
                 <h3>University of Wisconsin - Milwaukee</h3>
@@ -254,7 +255,7 @@
                 <p>Facebook, www.facebook.com/uwmstugov/.</p>
                 <a href="https://uwm.edu/graduateschool/students/admission/">UW-Milwaukee Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="marquetteL" style="display:none">
                 <h3>Marquette University</h3>
@@ -264,7 +265,7 @@
                 <p>“Get Ready for AWARM Welcome.” Marquette University, www.marquette.edu/visit/.</p>
                 <a href="https://graduate.admissions.marquette.edu/apply/">Marquette Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
     </main>

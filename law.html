@@ -34,21 +34,22 @@
         </nav>
     </header>
     <main>
+        <h2 id="top10">Top 10</h2>
+        <p id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row" id="schools">
+            <button onclick="toggleCard('stanford')">Stanford</button>
+            <button onclick="toggleCard('uChicago')">UChicago</button>
+            <button onclick="toggleCard('yale')">Yale</button>
+            <button onclick="toggleCard('uPenn')">UPenn</button>
+            <button onclick="toggleCard('uVirginia')">UVA</button>
+            <button onclick="toggleCard('harvard')">Harvard</button>
+            <button onclick="toggleCard('duke')">Duke</button>
+            <button onclick="toggleCard('NYU')">NYU</button>
+            <button onclick="toggleCard('columbia')">Columbia</button>
+            <button onclick="toggleCard('northwestern')">Northwestern</button>
+        </div>
+        <hr>
         <div class="topGrid">
-            <h2 id="top10">Top 10</h2>
-            <p id="helpText">Click on each school button to toggle their information card!</p>
-            <div class="button-row" id="schools">
-                <button onclick="toggleCard('stanford')">Stanford</button>
-                <button onclick="toggleCard('uChicago')">UChicago</button>
-                <button onclick="toggleCard('yale')">Yale</button>
-                <button onclick="toggleCard('uPenn')">UPenn</button>
-                <button onclick="toggleCard('uVirginia')">UVA</button>
-                <button onclick="toggleCard('harvard')">Harvard</button>
-                <button onclick="toggleCard('duke')">Duke</button>
-                <button onclick="toggleCard('NYU')">NYU</button>
-                <button onclick="toggleCard('columbia')">Columbia</button>
-                <button onclick="toggleCard('northwestern')">Northwestern</button>
-            </div>
             <div class="card" id="stanford" style="display:none">
                 <h3>Stanford University</h3>
                 <h4>#1 in the U.S. for Law.</h4>
@@ -57,7 +58,7 @@
                 <p>“Stanford University Wallpapers - Wallpaper Cave.” WallpaperCave, wallpapercave.com/stanford-university-wallpapers.</p>
                 <a href="https://gradadmissions.stanford.edu">Stanford Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uChicago" style="display:none">
                 <h3>University of Chicago</h3>
@@ -67,7 +68,7 @@
                 <p>Smentkowski, Elena. “Illinois Licenses Are Set for Some Big Changes in 2025-Here’s What to Know.” Secret Chicago, 26 Feb. 2025, secretchicago.com/illinois-id-laws-2025/.</p>
                 <a href="https://grad.uchicago.edu">University of Chicago Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="yale" style="display:none">
                 <h3>Yale University</h3>
@@ -77,7 +78,7 @@
                 <p>“Yale Wallpapers on Wallpapersafari.” WallpaperSafari, wallpapersafari.com/yale-wallpapers/.</p>
                 <a href="https://gsas.yale.edu/admissions">Yale Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uPenn" style="display:none">
                 <h3>University of Pennsylvania - Philadelphia</h3>
@@ -87,7 +88,7 @@
                 <p>“University of Pennsylvania.” Wikipedia, Wikimedia Foundation, 30 Sept. 2025, sv.wikipedia.org/wiki/University_of _Pennsylvania.</p>
                 <a href="https://provost.upenn.edu/for-students/graduate-and-professional-education/graduate-admissions/">UPenn Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uVirginia" style="display:none">
                 <h3>University of Virginia</h3>
@@ -97,7 +98,7 @@
                 <p>slack12. “Uva Sunrise #2.” Flickr, Yahoo!, 17 Nov. 2026, www.flickr.com/photos/slack12/3375469 663.</p>
                 <a href="https://www.virginia.edu/graduate-admission/">UVA Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="harvard" style="display:none">
                 <h3>Harvard University</h3>
@@ -107,7 +108,7 @@
                 <p>“Harvard University Wallpapers (20 Images).” WallpaperCat, wallpapercat.com/harvard-university-wallpapers.</p>
                 <a href="https://gsas.harvard.edu/office/admissions">Harvard Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="duke" style="display:none">
                 <h3>Duke University</h3>
@@ -117,7 +118,7 @@
                 <p>File:Duke University 08.Jpg - Wikimedia Commons, commons.wikimedia.org/wiki/File:Duke _University_08.jpg.</p>
                 <a href="https://gradschool.duke.edu/admissions/">Duke Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="NYU" style="display:none">
                 <h3>New York University</h3>
@@ -127,7 +128,7 @@
                 <p>SchoolScoops. “NYU Tours: Private Campus Tours with NYU Students.” SchoolScoops, www.schoolscoops.com/p/new-york-university.</p>
                 <a href="https://www.nyu.edu/admissions/graduate-admissions.html">NYU Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="columbia" style="display:none">
                 <h3>Columbia University</h3>
@@ -137,7 +138,7 @@
                 <p>“Columbia University Wallpapers.” Wallpapers.Com, wallpapers.com/columbia-university.</p>
                 <a href="https://www.gsas.columbia.edu/content/admissions">Columbia Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="northwestern" style="display:none">
                 <h3>Northwestern University</h3>
@@ -147,25 +148,26 @@
                 <p>University Reviews Policies after Off-Campus Shooting - Northwestern Now, news.northwestern.edu/stories/2023/ 04/university-reviews-policies-after-off-campus-shooting.</p>
                 <a href="https://www.northwestern.edu/admissions/graduate-admissions.html">Northwestern Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
 
+        <h2 id="local">Local 10</h2>
+        <p id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row" id="schools">
+            <button onclick="toggleCard('uChicagoL')">UChicago</button>
+            <button onclick="toggleCard('northwesternL')">Northwestern</button>
+            <button onclick="toggleCard('umTwinCitiesL')">UM-Twin Cities</button>
+            <button onclick="toggleCard('uwMadisonL')">UW-Madison</button>
+            <button onclick="toggleCard('uiUrbanaL')">UIUC</button>
+            <button onclick="toggleCard('marquetteL')">Marquette</button>
+            <button onclick="toggleCard('wayneStateL')">Wayne State</button>
+            <button onclick="toggleCard('uStThomasL')">UStThomas</button>
+            <button onclick="toggleCard('michiganStateL')">Michigan State</button>
+            <button onclick="toggleCard('huL')">Hamline</button>
+        </div>
+        <hr>
         <div class="localGrid">
-            <h2 id="local">Local 10</h2>
-            <p id="helpText">Click on each school button to toggle their information card!</p>
-            <div class="button-row" id="schools">
-                <button onclick="toggleCard('uChicagoL')">UChicago</button>
-                <button onclick="toggleCard('northwesternL')">Northwestern</button>
-                <button onclick="toggleCard('umTwinCitiesL')">UM-Twin Cities</button>
-                <button onclick="toggleCard('uwMadisonL')">UW-Madison</button>
-                <button onclick="toggleCard('uiUrbanaL')">UIUC</button>
-                <button onclick="toggleCard('marquetteL')">Marquette</button>
-                <button onclick="toggleCard('wayneStateL')">Wayne State</button>
-                <button onclick="toggleCard('uStThomasL')">UStThomas</button>
-                <button onclick="toggleCard('michiganStateL')">Michigan State</button>
-                <button onclick="toggleCard('huL')">Hamline</button>
-            </div>
             <div class="card" id="uChicagoL" style="display:none">
                 <h3>University of Chicago</h3>
                 <h4>#2 in the U.S. for Law.</h4>
@@ -174,7 +176,7 @@
                 <p>Smentkowski, Elena. “Illinois Licenses Are Set for Some Big Changes in 2025-Here’s What to Know.” Secret Chicago, 26 Feb. 2025, secretchicago.com/illinois-id-laws-2025/.</p>
                 <a href="https://grad.uchicago.edu">University of Chicago Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="northwesternL" style="display:none">
                 <h3>Northwestern University</h3>
@@ -184,7 +186,7 @@
                 <p>University Reviews Policies after Off-Campus Shooting - Northwestern Now, news.northwestern.edu/stories/2023/ 04/university-reviews-policies-after-off-campus-shooting.</p>
                 <a href="https://www.northwestern.edu/admissions/graduate-admissions.html">Northwestern Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="umTwinCitiesL" style="display:none">
                 <h3>University of Minnesota - Twin Cities</h3>
@@ -194,7 +196,7 @@
                 <p>“Visit the University of Minnesota Twin Cities.” Visit Us | University of Minnesota Twin Cities, admissions.tc.umn.edu/visit/visit-university-minnesota-twin-cities.</p>
                 <a href="https://grad.umn.edu/admissions">UM-Twin Cities Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uwMadisonL" style="display:none">
                 <h3>University of Wisconsin - Madison</h3>
@@ -204,7 +206,7 @@
                 <p>“University of Wisconsin–Madison Named an Innovation and Economic Prosperity University.” News, 15 Oct. 2025, news.wisc.edu/ university-of-wisconsin-madison-named-an-innovation-and-economic-prosperity-university/.</p>
                 <a href="https://gradapply.wisc.edu/apply/">UW-Madison Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uiUrbanaL" style="display:none">
                 <h3>University of Illinois - Urbana Champaign</h3>
@@ -214,7 +216,7 @@
                 <p>Castillo, Juan José Mendoza. “History of Programs at University of Illinois - Urbana Champaign.” Blog, 28 Mar. 2025, sabordavida.pt/ qual-e-a-historia-e-os-principais-programas-da-u-of-illinois-at-urbana-champaign/.</p>
                 <a href="https://grad.illinois.edu/admissions/apply-now">University of Illinois - Urbana Champaign Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="marquetteL" style="display:none">
                 <h3>Marquette University</h3>
@@ -224,7 +226,7 @@
                 <p>“Get Ready for AWARM Welcome.” Marquette University, www.marquette.edu/visit/.</p>
                 <a href="https://graduate.admissions.marquette.edu/apply/">Marquette Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="wayneStateL" style="display:none">
                 <h3>Wayne State University</h3>
@@ -234,7 +236,7 @@
                 <p>“Wayne State University, Old Main Building with Historic Landmark...” Getty Images, www.gettyimages.com.au/detail/photo/ wayne-state-university-old-main-building-with-royalty-free-image/128253191.</p>
                 <a href="https://gradschool.wayne.edu/admissions">Wayne State Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="uStThomasL" style="display:none">
                 <h3>University of Saint Thomas - Minneapolis</h3>
@@ -244,7 +246,7 @@
                 <p>“University of St. Thomas (Minnesota).” Wikipedia, Wikimedia Foundation, 13 Nov. 2026, en.wikipedia.org/wiki/University_of_St. _Thomas_(Minnesota).</p>
                 <a href="https://www.stthomas.edu/admissions/graduate/">UStThomas Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="michiganStateL" style="display:none">
                 <h3>Michigan State University</h3>
@@ -254,7 +256,7 @@
                 <p>“Michigan State University: Lansing, MI.” Choose Lansing, www.lansing.org/michigan-state-university/.</p>
                 <a href="https://admissions.msu.edu/apply/graduate-students">Michigan State Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
             <div class="card" id="huL" style="display:none">
                 <h3>Hamline University - St Paul</h3>
@@ -264,7 +266,7 @@
                 <p>(@1105_jp), jpellgen. “Hamline University - Old Main.” Flickr, Yahoo!, 17 Nov. 2026, www.flickr.com/photos/jpellgen/944324 1557/.</p>
                 <a href="https://mitchellhamline.edu/admission/applying/">Hamline Graduate Admissions</a>
                 <hr>
-                <button class="rankButton">Add to next rank spot</button>
+                <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
     </main>

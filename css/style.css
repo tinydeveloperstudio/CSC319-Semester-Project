@@ -10,6 +10,7 @@ body {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 18px;
+    padding-left: 30px;
 }
 
 .card {
@@ -92,10 +93,13 @@ img {
     max-width: 90%;
 }
 
-#top10, #local, #helpText {
-    grid-column: span 4;
+#top10, #local, #rank {
     padding-left: 10px;
     margin-bottom: 0px;
+}
+
+#helpText {
+    padding-left: 10px;
 }
 
 #rankingList {
@@ -106,6 +110,19 @@ img {
     row-gap: 10px;
 }
 
+hr {
+    display: block;
+    height: 4px;
+    width: 98.5%;
+    background-color: rgb(181, 195, 216);
+    border: 2px solid rgb(181, 195, 216);
+}
+
+.card hr {
+    background-color: rgb(92, 125, 175);
+    border: 2px solid rgb(92, 125, 175);
+}
+
 @media (max-width: 1000px) {
     .topGrid, .localGrid {
         display: grid;
@@ -113,7 +130,7 @@ img {
         gap: 18px;
     }
 
-    #top10, #local, .button-row {
+    #top10, #local, .button-row, #rank, #helpText {
         grid-column: span 2;
     }
 }
@@ -125,7 +142,7 @@ img {
         gap: 18px;
     }
 
-    #top10, #local, .button-row {
+    #top10, #local, .button-row, #rank, #helpText {
         grid-column: span 1;
     }
 
