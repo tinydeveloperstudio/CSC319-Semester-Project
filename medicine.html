@@ -4,16 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Graduate Schools Medicine</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="javascript/script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Graduate Schools Comparison</h1>
-        <h2>Medicine</h2>
-
-        <nav id="studiesType">
-            <ul>
+    <header class="container-fluid">
+        <h1 class="h1 mx-3">Graduate Schools Comparison</h1>
+        <h2 class="h2 mx-3">Medicine</h2>
+        <div class="col text-end">
+        <button class="btn-primary mb-3" id="buttonCollapse">Hide Program Types</button>
+        <nav id="studiesType" class="nav-justified">
+            <ul class="gap-3 mx-3">
                 <li><a href="index.html">Science</a></li>
                 <li><a href="math.html">Math</a></li>
                 <li><a href="education.html">Education</a></li>
@@ -24,9 +26,9 @@
                 <li><a href="computerScience.html">Computer Science</a></li>
             </ul>
         </nav>
-
+        </div>
         <nav id="localOrTop">
-            <ul>
+            <ul class="mx-3">
                 <li><a href="#top10">Top 10</a></li>
                 <li><a href="#local">Local 10</a></li>
                 <li><a href="#rank">Personal Ranking</a></li>
@@ -34,9 +36,10 @@
         </nav>
     </header>
     <main>
-        <h2 id="top10">Top 10</h2>
-        <p id="helpText">Click on each school button to toggle their information card!</p>
-        <div class="button-row" id="schools">
+        <br>
+        <h2 class="mx-3" id="top10">Top 10</h2>
+        <p class="mx-3" id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row mx-4" id="schools">
             <button onclick="toggleCard('dartmouth')">Dartmouth</button>
             <button onclick="toggleCard('easternCarolina')">ECU</button>
             <button onclick="toggleCard('uwMadison')">UW-Madison</button>
@@ -48,8 +51,8 @@
             <button onclick="toggleCard('uhManoa')">UH-Manoa</button>
             <button onclick="toggleCard('saintLouisU')">SLU</button>
         </div>
-        <hr>
-        <div class="topGrid">
+        <br>
+        <div class="topGrid mx-4">
             <div class="card" id="dartmouth" style="display:none">
                 <h3>Dartmouth College</h3>
                 <h4>Tier 1 rank in the U.S. for Medicine.</h4>
@@ -151,10 +154,10 @@
                 <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
-
-        <h2 id="local">Local 10</h2>
-        <p id="helpText">Click on each school button to toggle their information card!</p>
-        <div class="button-row" id="schools">
+        <br>
+        <h2 class="mx-3" id="local">Local 10</h2>
+        <p class="mx-3" id="helpText">Click on each school button to toggle their information card!</p>
+        <div class="button-row mx-4" id="schools">
             <button onclick="toggleCard('uwMadisonL')">UW-Madison</button>
             <button onclick="toggleCard('umTwinCitiesL')">UM-Twin Cities</button>
             <button onclick="toggleCard('michiganStateL')">Michigan State</button>
@@ -166,8 +169,8 @@
             <button onclick="toggleCard('northwesternL')">Northwestern</button>
             <button onclick="toggleCard('medCollegeWisL')">Medical College of Wisconsin</button>
         </div>
-        <hr>
-        <div class="localGrid">
+        <br>
+        <div class="localGrid mx-4">
             <div class="card" id="uwMadisonL" style="display:none">
                 <h3>University of Wisconsin - Madison</h3>
                 <h4>Tier 1 rank in the U.S. for Medicine.</h4>
@@ -269,13 +272,13 @@
                 <button class="rankButton">Add to Next Rank Spot</button>
             </div>
         </div>
+        <br>
     </main>
     <footer>
-        <div class="rankGrid">
-            <h2 id="rank">Personal Ranking List</h2>
+        <h2 class="mb-2 mx-3" id="rank">Personal Ranking List</h2>
+        <div class="rankGrid mx-4">
             <ol id="rankingList"></ol>
         </div>
     </footer>
-    
 </body>
 </html>

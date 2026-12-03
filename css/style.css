@@ -9,35 +9,22 @@ body {
 .topGrid, .localGrid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-    padding-left: 30px;
+    gap: 40px;
 }
 
 .card {
     grid-column: span 1;
-    max-width: 90%;
-    padding: 10px;
-    padding-bottom: 20px;
-    padding-top: 0px;
+    max-width: 250%;
+    padding: 20px;
     border-radius: 15px;
     background-color: rgb(167, 184, 205);
 }
 
 header {
-    display: grid;
-    padding: 18px;
-    margin: -8px;
-    grid-template-columns: repeat(5, 1fr);
     background-color: rgb(145, 166, 193);
+    padding: 10px;
 }
 
-header h1 {
-    grid-column: span 4;
-}
-
-header h2 {
-    grid-column: span 2;
-}
 
 .button-row {
     grid-column: span 4;
@@ -62,11 +49,18 @@ button:hover, li a:hover {
     cursor: pointer;
 }
 
-#studiesType, #localOrTop {
-    grid-column: span 3;
+#studiesType ul {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    list-style-type: none;
+    column-gap: 10px;
+    row-gap: 30px;
+    align-items: flex-end;
+    justify-content: flex-end;
 }
 
-#localOrTop ul, #studiesType ul {
+#localOrTop ul {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
@@ -79,7 +73,7 @@ button:hover, li a:hover {
 
 li a {
     text-decoration: none;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: bolder;
     color: black;
     border-radius: 5px;
@@ -123,6 +117,11 @@ hr {
     border: 2px solid rgb(92, 125, 175);
 }
 
+#buttonCollapse {
+    display: none;
+    justify-self: flex-end;
+}
+
 @media (max-width: 1000px) {
     .topGrid, .localGrid {
         display: grid;
@@ -134,12 +133,13 @@ hr {
         grid-column: span 2;
     }
 
-    #studiesType ul, #localOrTop ul {
+    #studiesType ul {
         flex-direction: column;
+        text-align: right;
     }
 
-    #studiesType ul {
-        text-align: right;
+    #buttonCollapse {
+        display: block;
     }
 }
 
@@ -155,18 +155,16 @@ hr {
     }
 
     #rankingList {
-        display: flex;
-        flex-wrap: wrap;
         flex-direction: column;
-        column-gap: 40px;
-        row-gap: 10px;
+        justify-content: flex-end;
     }
 
-    #studiesType ul, #localOrTop ul {
+    #localOrTop ul {
         flex-direction: column;
     }
 
     #studiesType ul {
+        flex-direction: column;
         text-align: right;
     }
 }

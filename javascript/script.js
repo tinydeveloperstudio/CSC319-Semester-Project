@@ -9,6 +9,20 @@ function getRanking() {
     }
 }
 
+const programButtons = document.getElementById("studiesType");
+const collapseButton = document.getElementById("buttonCollapse");
+
+collapseButton.addEventListener("click", () => {
+    if (programButtons.className.trim().match("collapse")) {
+        programButtons.className = "nav-justified";
+        collapseButton.textContent = "Hide Program Types";
+    }
+    else {
+        programButtons.className = "collapse";
+        collapseButton.textContent = "Show Program Types";
+    }
+});
+
 function dataRender() {
     if (!rankList) {
         return;
@@ -23,6 +37,7 @@ function dataRender() {
         removeButton.type = "button";
         removeButton.classList.add("remove");
         removeButton.textContent = "Remove";
+        removeButton.className = "mx-2";
         removeButton.addEventListener("click", () => {
             const ranking = getRanking();
             ranking.splice(index, 1);
@@ -63,6 +78,13 @@ function rankButton (event) {
         dataRender();
     }
 }
+
+window.addEventListener("resize", () => {
+    if (window.innerWidth > 1000) {
+        programButtons.className = "nav-justified";
+        collapseButton.textContent = "Hide Program Types";
+    }
+})
 
 document.querySelectorAll(".rankButton").forEach(button => {
     button.addEventListener("click", rankButton);
