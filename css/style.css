@@ -133,6 +133,14 @@ hr {
     #top10, #local, .button-row, #rank, #helpText {
         grid-column: span 2;
     }
+
+    #studiesType ul, #localOrTop ul {
+        flex-direction: column;
+    }
+
+    #studiesType ul {
+        text-align: right;
+    }
 }
 
 @media (max-width: 600px) {
@@ -152,5 +160,13 @@ hr {
         flex-direction: column;
         column-gap: 40px;
         row-gap: 10px;
+    }
+
+    #studiesType ul, #localOrTop ul {
+        flex-direction: column;
+    }
+
+    #studiesType ul {
+        text-align: right;
     }
 }
